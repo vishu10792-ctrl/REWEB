@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+  --color-gold-50: #fcfbfa;
+  --color-gold-100: #f7f3ec;
+  --color-gold-200: #efe5d4;
+  --color-gold-400: #e8dcc4;
+  --color-gold-500: #c9b69b;
+  --color-gold-600: #a89478;
+  --color-gold-700: #85745d;
+}
+
+::selection {
+  background-color: black;
+  color: white;
+}
+

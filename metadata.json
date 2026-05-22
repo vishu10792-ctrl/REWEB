@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Crest Realty",
+  "description": "Premium real estate consultancy specializing in luxury properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
